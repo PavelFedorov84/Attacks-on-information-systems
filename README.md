@@ -50,7 +50,6 @@ irc
 ajp13        Apache Jserv (Protocol v1.3)
 http         Apache Tomcat/Coyote JSP engine 1.1
 
-```
 После сканирования обнаружены следеющие уязвимости:
 
 https://www.exploit-db.com/exploits/17491
